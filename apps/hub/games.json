@@ -1,0 +1,7 @@
+[
+  { "id": "neon-rush", "title": "Neon Rush", "genre": "Endless runner", "blurb": "Dodge and phase-shift through a tunnel of light.", "tech": "Instancing, bloom, provably fair procedural tracks", "color": "#22e6ff" },
+  { "id": "crystal-keep", "title": "Crystal Keep", "genre": "Tower defense", "blurb": "Your towers are the maze. Combine elements.", "tech": "Live flow-field pathfinding", "color": "#b39bff" },
+  { "id": "pocket-drift", "title": "Pocket Drift", "genre": "Racing", "blurb": "Drift toy cars around a giant desk.", "tech": "Arcade drift physics, spline track, ghost replay", "color": "#ff8a4c" },
+  { "id": "sky-isles", "title": "Sky Isles", "genre": "3D platformer", "blurb": "Jump and glide to wake the lighthouse.", "tech": "Custom character controller, wind and moving platforms", "color": "#7bd88f" },
+  { "id": "glow-cave", "title": "Glow Cave", "genre": "Light puzzle", "blurb": "The colour of your light changes the world.", "tech": "Dynamic light rules, every level proven solvable by a solver", "color": "#ffd166" }
+]

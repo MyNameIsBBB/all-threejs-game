@@ -1,0 +1,1 @@
+{ "name": "@atg/pocket-drift", "version": "0.1.0", "private": true, "type": "module", "dependencies": { "@atg/core": "*", "three": "0.187.0" } }

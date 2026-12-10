@@ -1,0 +1,1 @@
+{ "name": "@atg/core", "version": "0.1.0", "private": true, "type": "module", "exports": { ".": "./src/index.ts", "./sim": "./src/sim.ts" }, "dependencies": { "three": "0.187.0" } }

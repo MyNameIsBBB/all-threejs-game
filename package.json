@@ -1,0 +1,30 @@
+{
+  "name": "all-threejs-game",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "games/*"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:test": "vite build --mode test",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "check": "npm run typecheck && npm test",
+    "test:e2e": "npm run build:test && playwright test --grep-invert \"@visual|@perf\"",
+    "test:visual": "npm run build:test && playwright test --grep @visual",
+    "test:perf": "npm run build:test && playwright test --grep @perf && npm run build && node scripts/check-size.mjs",
+    "capture": "npm run build:test && node scripts/capture.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^22.20.8",
+    "@types/three": "^0.187.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  }
+}
